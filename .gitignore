@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Environment
+.env
+
+# Model weights
+backend/model/weights/*
+!backend/model/weights/.gitkeep
+backend/model/*.onnx
+backend/model/*.onnx.data
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+
+# Backend Data
+backend/retinai.db
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+backend/static/heatmaps/*
+!backend/static/heatmaps/.gitkeep
+backend/static/reports/*
+!backend/static/reports/.gitkeep
